@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Ritual Draw - Welcome</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Canvas for interactive background -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- Welcome container -->
+  <div class="container">
+    <h1>Welcome!</h1>
+    <h2>Daily Ritual Draw for UK & Ireland Sports Fans</h2>
+
+    <div class="section">
+      <label>Are you 18 years of age or older?</label>
+      <div class="age-buttons">
+        <button onclick="confirmAge(true)">✔ Yes, 18+</button>
+        <button onclick="confirmAge(false)">✖ Under 18</button>
+      </div>
+    </div>
+
+    <div class="section">
+      <label>Your Location</label>
+      <input type="text" id="cityInput" placeholder="Enter your city (e.g., Dublin, London)" />
+      <select id="countrySelect">
+        <option value="United Kingdom">United Kingdom</option>
+        <option value="Ireland">Ireland</option>
+      </select>
+      <p class="note">Used for regional leaderboards and localized content</p>
+    </div>
+
+    <div class="section privacy">
+      <p><strong>Privacy First:</strong> All your data is stored locally on your device only. We don’t collect or transmit any information.</p>
+    </div>
+
+    <button class="continue-btn" onclick="submitForm()">Continue</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
+

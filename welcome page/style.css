@@ -1,0 +1,94 @@
+/* style.css */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+}
+
+/* Canvas background with pastel gradient */
+#bgCanvas {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: -1;
+  background: linear-gradient(-45deg, #fceabb, #f8b500, #ffecd2, #fcb69f, #a1c4fd, #c2e9fb);
+  background-size: 1200% 1200%;
+  animation: gradientShift 30s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Welcome box */
+.container {
+  max-width: 500px;
+  margin: 3rem auto;
+  background-color: rgba(255, 255, 255, 0.33);
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(243, 75, 100, 0.6); /* soft pink glow */
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+h1 {
+  color: #ff7eb9; /* pastel pink */
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #6a82fb; /* soft blue */
+}
+
+.section {
+  margin-bottom: 1.5rem;
+}
+
+.age-buttons button {
+  margin: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #a1c4fd; /* pastel blue */
+  color: #000;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.age-buttons button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #fcb69f; /* peach glow */
+}
+
+input, select {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.continue-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #6a82fb; /* soft blue */
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.continue-btn:hover {
+  background-color: #ff7eb9; /* pastel pink */
+  transform: scale(1.05);
+}
+
